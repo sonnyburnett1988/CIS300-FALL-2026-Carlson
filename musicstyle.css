@@ -1,0 +1,72 @@
+ * {
+  cursor: url("cursor.gif"), auto !important;
+  } 
+  
+ * {
+  box-sizing: border-box;
+    }
+    body{
+      text-align: center;
+      background:url("introback.gif") repeat-x;
+      background-attachment: fixed;
+      background-color: var(--span);
+      margin: 0;
+    }
+    
+    h1{
+      color:white;
+    }
+  
+
+  
+    .row {
+  display: -ms-flexbox; 
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  padding: 0 20px;
+
+}
+
+.column {
+  -ms-flex: 25%;
+  flex: 25%;
+  max-width: 25%;
+  padding: 0 10px;
+  
+}
+
+.column img {
+  margin-top: 10px;
+  vertical-align: middle;
+  width: 80%;
+}
+
+@media screen and (max-width: 800px) {
+  .column {
+    -ms-flex: 50%;
+    flex: 50%;
+    max-width: 50%;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .column {
+    -ms-flex: 100%;
+    flex: 100%;
+    max-width: 100%;
+  }
+}
+image {
+  border-radius: 2px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+image:hover {opacity: 1;}
+
+@media only screen and (max-width: 700px){
+  .modal-content {
+    width: 100%;
+  }
+}

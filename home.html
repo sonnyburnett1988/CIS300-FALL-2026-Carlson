@@ -1,0 +1,137 @@
+<html>
+<head>
+<link href="style.css" rel="stylesheet">
+<link href="style2.css" rel="stylesheet">
+<meta charset="utf-8">
+<title>lemon grove</title>
+
+
+</head>
+<div class="fade-in">
+<div class="fade-in" id="box" style="position:fixed;z-index:-10;right:30px;bottom:0px;"><img src="reading.png"></div> 
+<div class="fade-in" style="position:fixed;z-index:-95;right:50px;top:50px;"><img src="ywing.gif" width= "120%" height="120%"></div>
+<div style="position:fixed;z-index:-90;left:0px;bottom:-50px;"><img src="https://file.garden/Zdk07-gxzVCR-6no/website%20imagery/pplanet.gif"></div>
+<div style="position:fixed;z-index:-50;left:210px;bottom:40px;"><img src="snow.gif"></div>
+<div style="position:fixed;z-index:-50;left:110px;bottom:40px;"><img src="ghost.gif"></div>
+<div class="fade-in" id="box" style="position:fixed;left:860px;top:10px;"><img src="flaming.gif"></div>
+<div class="fade-in" id="box" style="position:fixed;left:1060px;top:10px;"><img src="brd.gif"></div>
+<div class="fade-in" id="box" style="position:fixed;left:960px;bottom: 300px;"><img src="ufo.gif"></div>
+<div class="fade-in" id="box" style="position:fixed;left:1380px;top: 320px;"><img src="skele.gif"></div>
+<div class="fade-in" id="box" style="position:fixed;left:960px;bottom: 500px;"><img src="orb.gif"></div>
+<div class="fade-in" id="box" style="position:fixed;left:1500px;top: 500px;"><img src="dragon.gif"></div>
+<div class="fade-in" id="box" style="position:fixed;z-index:-50;left:10px;bottom:40px;"><img src="neon.gif" width="87%" height="87%"></div>
+</div>
+
+<div class="fade-in2">
+	
+<taskbar>
+
+<div id='tt'></div>
+</taskbar>
+
+<body>
+		
+		<div class="win_back">
+			<a href="intro.html" target="windows"><img src="house.gif" class="icons"><br>Home</a>
+		</div>
+		<div class="win_back">
+			<a href="music.html" target="top"><img src="cassette.gif" class="icons"><br>Music</a>
+		</div>
+		<div class="win_back">
+			<a href="shrines.html" target="windows"><img src="solo.gif" class="icons"><br>Shrines</a>
+		</div>
+		<div class="win_back">
+			<a href="favmedia.html" target="top"><img src="blog.gif" class="icons"><br>Fav Media</a>
+		</div>
+		<div class="win_back">
+			<a href="DONTCLICK.html" target="top"><img src="skull.gif" class="icons"><br>NO</a>
+		</div>
+		<div class="win_back">
+			<a href="form.html" target="top"><img src="pen.gif" class="icons"><br>Guest Book</a>
+		</div>
+
+
+
+		<div class="windows_move">
+			
+			<div class="window" style="width: 590px; height: auto;">
+				<div class="title-bar">
+					<div class="title-bar-text">Lemon Grove</div>
+					<div class="title-bar-controls">
+						<button aria-label="Minimize" onclick="giveMessage('why did you try to minimize?')"></button>
+						<button aria-label="Maximize" onclick="giveMessage('Im flattered')"></button>
+						<button aria-label="Close" onclick="giveMessage('do you hate me?')"></button>
+					</div>
+				</div>
+				<div class="window-body">
+					<iframe id="windows" name="windows" src="intro.html" width="570" height="700"></iframe>
+				</div>
+				<div class="status-bar">
+					<p class="status-bar-field">lemongrove | Copyright 202X | <a href="mailto:kcarls33@asu.edu"> contact me</a></p>
+				</div>
+			</div>
+		</div>
+	
+	</body>
+
+	<script>
+	function updateClock() {
+	const currentTime = new Date();
+	let hours = currentTime.getHours();
+	let minutes = currentTime.getMinutes();
+	const period = hours >= 12 ? 'PM' : 'AM';
+	
+		hours = hours % 12 || 12;
+	minutes = minutes < 10 ? '0' + minutes : minutes;
+	const clockTime = hours + ':' + minutes +' ' + period;
+	document.getElementById('tt').textContent = clockTime;
+	}
+	setInterval(updateClock, 1000); 
+	updateClock(); 
+	</script>
+
+	<div id="musicplayer">
+	<div id="draggable" class="window">
+	<div class="title-bar">
+	<div class="title-bar-text">
+	</div>media player
+	<div class="title-bar-controls"><a><div onclick="pauseAudio()" class="exitx">X</div></a></div></div>
+
+	<div class="window-body-musicplayer">
+	<audio id="music" autoplay="" loop="" src="https://file.garden/Zdk07-gxzVCR-6no/music/rainbow%20speedway.mp3"></audio>
+	<div align=center>
+	</td><td width=180px><div align=center>
+	<div class="musicinfo"><marquee width=110px scrollamount="2">cloud 9 - rainbow speedway</marquee> | 3:01</div>
+
+	<button onclick="playAudio()">▶</button>
+	<button onclick="pauseAudio()">⏸</button>
+	<script>
+	var x = document.getElementById("music"); 
+
+	function playAudio() { 
+	x.play(); 
+	} 
+
+	function pauseAudio() { 
+	x.pause(); 
+	} 
+	</script>
+						<script>
+						var audio = document.getElementById("music");
+						audio.volume = 0.3;
+					</script>
+	</div>
+
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+	<script src="https://momentjs.com/downloads/moment.min.js">
+	</script><script src="script2.js"></script>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+  <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.js"></script>
+  <script>
+  $( function() {
+    $( "#musicplayer" ).draggable();
+  } );
+  </script>
+
+</html>

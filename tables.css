@@ -1,0 +1,86 @@
+* {
+  cursor: url("cursor.gif"), auto !important;
+  } 
+
+@font-face {
+  font-family: Pixel Operator;
+  src: url('PixelOperator.ttf');
+  src: url('PixelOperator.woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --purble:#7B7B94;
+  --pink:#ec3874;
+  --purp:#e09bf5;
+  --yellow:#ffd65c;
+  --font:#302C30;
+  --white:#F9F5EA;
+}
+
+body {
+  background-color: transparent; 
+  font-size:24px;
+  font-family: 'Pixel Operator';
+  color: var(--font);
+  position: relative;
+  background-image: url("bgtable.jpg");
+  background-attachment: fixed;
+}
+
+span {
+  background-color:var(--purp);
+}
+
+img {
+  display: block;
+  margin: 0;
+}
+buttons img{
+  display: inline;
+  vertical-align: bottom;
+}
+a:link, a:visited {
+  color: #302C30;
+  text-decoration: none;
+}
+a:hover, a:active {
+  background-color:var(--purble);
+  color:var(--span-bg)
+}
+::selection {
+  background:var(--purble);
+}
+
+.subtitle {
+ border-radius:25px;
+  background-color:var(--pink);  
+ font-size:16px;  
+ font-family: 'Arial Black';
+  color: var(--font-bg);
+  text-align:center;
+  text-shadow:
+    2px 2px 0 var(--yellow),
+    -2px 2px 0 var(--yellow),
+    -2px -2px 0 var(--yellow),
+    2px -2px 0 var(--yellow);
+}
+
+.linkbutton {
+ border-radius:25px;  
+ font-family: 'Pixel Operator';
+  background-color:var(--pink);  
+  font-weight: bold;
+  text-align:center;
+}
+
+.linkbutton:hover {
+  background-color:var(--purble);
+  color:var(--white)
+}
+
+table, th, td {
+  border: 1px var(--purble);
+  border-collapse: collapse;
+}
